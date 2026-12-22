@@ -1,0 +1,19 @@
+deployments/monitor/grafana/milvus-dashboard.json
+  s_10df4db5da63fb::t_3c07f7f1466da9 10305
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "49521604b29b8d24eb277d98fb1b26e242690971",
+  "prompts": {},
+  "sessions": {
+    "s_10df4db5da63fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e18-f938-73a2-979c-e567768a376b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "lianyu.sun <lianyu.sun@ly.com>"
+    }
+  }
+}
