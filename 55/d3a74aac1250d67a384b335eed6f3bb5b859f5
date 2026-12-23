@@ -1,0 +1,21 @@
+internal/proxy/impl_test.go
+  s_46ce7285c2a8d5::t_265b6885d27b71 1914-1932,1936-1939,1942
+internal/proxy/impl.go
+  s_46ce7285c2a8d5::t_265b6885d27b71 7018-7026
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "55d3a74aac1250d67a384b335eed6f3bb5b859f5",
+  "prompts": {},
+  "sessions": {
+    "s_46ce7285c2a8d5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a2d0-1741-78d3-83c3-403d51a3c210",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "lianyu.sun <lianyu.sun@ly.com>"
+    }
+  }
+}
